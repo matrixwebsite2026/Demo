@@ -1,1 +1,2 @@
-Revision 05 multimedia prototype. Upload all files to repository root. Product imagery is AI-generated illustrative material. No verified project photos, videos or official social profile URLs supplied. Forms validate locally only. Climate manual only. Existing hero compositions differ. No live deployment.
+MATRIX Website Demonstration | Revision 07 | MATRIX-COL-SYS-R01
+Client design-review build. Images are illustrative, not verified projects or staff. Forms demonstrate the enquiry flow without transmitting personal information. Product claims, certificates, warranty terms and project evidence require separate verification.
